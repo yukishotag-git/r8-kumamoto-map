@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-15T22:41:15.743Z",
+ "generated": "2026-11-22T23:17:15.692Z",
  "files": [
   {
    "file": "core.json",
@@ -9,17 +9,17 @@
     32.67,
     130.7543
    ],
-   "count": 288
+   "count": 298
   },
   {
    "file": "kumamoto-city.json",
    "bbox": [
-    32.6988,
-    130.5823,
-    32.971,
-    130.8187
+    null,
+    null,
+    null,
+    null
    ],
-   "count": 687
+   "count": 0
   },
   {
    "file": "north.json",
@@ -39,7 +39,7 @@
     32.7059,
     130.9228
    ],
-   "count": 66
+   "count": 71
   },
   {
    "file": "east.json",
@@ -49,7 +49,7 @@
     32.8352,
     131.1632
    ],
-   "count": 75
+   "count": 76
   },
   {
    "file": "south.json",
@@ -59,7 +59,7 @@
     32.3669,
     130.6105
    ],
-   "count": 54
+   "count": 52
   },
   {
    "file": "amakusa.json",
@@ -75,11 +75,11 @@
    "file": "hitoyoshi.json",
    "bbox": [
     32.1901,
-    130.6458,
+    130.6459,
     32.4377,
     131.0094
    ],
-   "count": 140
+   "count": 125
   }
  ]
 }
