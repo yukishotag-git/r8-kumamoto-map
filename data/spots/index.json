@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-22T23:17:15.692Z",
+ "generated": "2026-11-29T23:49:38.751Z",
  "files": [
   {
    "file": "core.json",
@@ -14,12 +14,12 @@
   {
    "file": "kumamoto-city.json",
    "bbox": [
-    null,
-    null,
-    null,
-    null
+    32.697,
+    130.5823,
+    32.971,
+    130.8187
    ],
-   "count": 0
+   "count": 691
   },
   {
    "file": "north.json",
@@ -59,7 +59,7 @@
     32.3669,
     130.6105
    ],
-   "count": 52
+   "count": 54
   },
   {
    "file": "amakusa.json",
