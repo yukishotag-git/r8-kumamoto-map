@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:49:38.751Z",
+ "generated": "2026-12-07T00:05:29.236Z",
  "files": [
   {
    "file": "core.json",
@@ -59,7 +59,7 @@
     32.3669,
     130.6105
    ],
-   "count": 54
+   "count": 55
   },
   {
    "file": "amakusa.json",
@@ -69,7 +69,7 @@
     32.5894,
     130.466
    ],
-   "count": 256
+   "count": 255
   },
   {
    "file": "hitoyoshi.json",
